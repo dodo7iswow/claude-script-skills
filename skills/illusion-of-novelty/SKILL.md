@@ -79,6 +79,12 @@ The five components decide WHAT the hook says. Triple Hook Alignment decides whe
 
 ---
 
+## Audience chart (required with every script)
+
+Every time you finish a new or rewritten script, in any mode, also make its audience chart. This is part of the deliverable, so do it without being asked. Follow `references/audience-chart.md`: name the five groups for the user's niche, pick one level, run `scripts/audience_chart.py`, and deliver the chart with the script. When the user changes the script or its audience, make the chart again. Skip it only if the user says they don't want it, or if no script was written, such as a hook score or a performance analysis.
+
+---
+
 ## Mode: Co-Writer
 
 Work through these in order with the user. The answers become the script — don't treat this as a form, treat it as a conversation where each answer is a line you're drafting.
@@ -93,7 +99,7 @@ Work through these in order with the user. The answers become the script — don
 8. **Read it out loud** (mentally): short sentences, spoken rhythm, sounds like sharing a secret, not a press release.
 9. **Align the three hooks.** Pick the one key phrase that carries the reveal. Write the on-screen text hook using that phrase, make sure the spoken line says it, and describe the opening visual that literally shows it. Run the Sound Off and Eyes Closed test on paper.
 
-Deliver the script as clean, speakable copy, with the **text hook** and **opening visual** written above the spoken hook so all three are visible together. Then briefly note which component each part is doing, so the user learns the framework as you go. If the topic is substantial or the user wants a file, save the script as a `.md` file and send it.
+Deliver the script as clean, speakable copy, with the **text hook** and **opening visual** written above the spoken hook so all three are visible together. Then briefly note which component each part is doing, so the user learns the framework as you go. Make the audience chart and deliver it with the script. If the topic is substantial or the user wants a file, save the script as a `.md` file and send it.
 
 ## Mode: Gut Check
 
@@ -174,8 +180,7 @@ If either answer is no, go back to Step 2.
 3. **What I'm changing:** which Step 2 lever(s), in one or two lines.
 4. **The new script:** text hook, first shot, and spoken script, as in Co-Writer.
 5. **Stand out test:** yes or no for both questions, with one line of reasoning each.
-
-If the audience-check skill is available, offer to run it on the new script to confirm it reaches the user's target audience.
+6. **Audience chart:** drawn for the new script, as described above.
 
 ---
 
