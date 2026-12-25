@@ -13,7 +13,7 @@ The skill is in [skills/illusion-of-novelty](skills/illusion-of-novelty/SKILL.md
 
 ## A chart with every script
 
-![Audience chart with five levels, using a wedding photographer as the example](charts/audience-mountain.svg)
+![Audience chart with five levels, using a wedding photographer as the example](charts/audience-chart.svg)
 
 Every time the skill writes a script, it also draws a chart of who that script will mostly bring in. This made up example is for a wedding photographer. The level is Claude's judgment from the words of the script, not measured data.
 
